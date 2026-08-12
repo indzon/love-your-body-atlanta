@@ -1,0 +1,2 @@
+:HL["/love-your-body-atlanta/_next/static/chunks/06t~r6zis965n.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"8ecbfKw4O9ccqBIrcWoW8"}
